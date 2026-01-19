@@ -1,14 +1,8 @@
-// input = hello
-// output= olleh
+let text = 'hello';
+let reversed = '';
 
-function reverseString(rever) {
-  let reversed = '';
-
-  for (let i = rever.length - 1; i >= 0; i--) {
-    reversed = reversed + rever[i];
-  }
-
-  return reversed;
+for (let i = text.length - 1; i >= 0; i--) {
+  reversed += text[i];
 }
 
-console.log(reverseString('hello')); 
+console.log(reversed); 

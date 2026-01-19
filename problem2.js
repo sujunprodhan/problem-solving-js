@@ -1,14 +1,11 @@
-function countVowels(str) {
-  let count = 0;
-  let vowels = 'aeiou';
+let word = 'programming';
+let vowels = 'aeiou';
+let vowelCount = 0;
 
-  for (let i = 0; i < str.length; i++) {
-    if (vowels.includes(str[i])) {
-      count++;
-    }
+for (let i = 0; i < word.length; i++) {
+  if (vowels.includes(word[i])) {
+    vowelCount++;
   }
-
-  return count;
 }
 
-console.log(countVowels('programming')); 
+console.log(vowelCount); // 3
